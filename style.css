@@ -389,11 +389,13 @@ header{
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px;
+    
 }
-.lista-produtos{
+.f-content{
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 20px;
+    margin-top: 20px;
 }
 .produto{
     display: flex;
@@ -437,4 +439,21 @@ header{
     font-family: var(--font2);
     font-weight: bold;
     font-size: 1.2rem;
+}
+.compras-F{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: var(--cor1);
+    color: var(--cor4);
+    border: none;
+    border-radius: 15px;
+    padding: 3px;
+    cursor: pointer;
+ 
+}
+.compras-F img{
+    width: 40px;
+    height: 40px;
 }
