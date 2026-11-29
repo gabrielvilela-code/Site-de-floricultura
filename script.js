@@ -49,3 +49,23 @@ btnprev.addEventListener('click', prevslider)
 // 2 Filtro das Categorias
 
 const Botoescategorias = document.querySelectorAll(".seta-produto");
+
+const produtos = document.querySelectorAll(".produto");
+
+const btnmostrar = document.getElementById("mostrar-todos");
+
+Botoescategorias.forEach(function(botao){
+    botao.addEventListener("click", function(){
+        const categoriaSelecionada = botao.dataset.categoria;
+
+        produtos.forEach(function(produto){
+            if(produto.dataset.categoria ===categoriaSelecionada){
+                produto.style.display = "";
+            } else{
+                produto.style.display = "none";
+            }
+
+        });
+        
+    });
+});
