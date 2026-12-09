@@ -60,9 +60,9 @@ Botoescategorias.forEach(function(botao){
 
         produtos.forEach(function(produto){
             if(produto.dataset.categoria ===categoriaSelecionada){
-                produto.style.display = "";
+              produto.classList.remove("oculto");
             } else{
-                produto.style.display = "none";
+                 produto.classList.add("oculto");
             }
 
         });
