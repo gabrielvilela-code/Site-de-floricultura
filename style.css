@@ -463,3 +463,16 @@ header{
     display: none;
  
 }
+#mostrar-todos{
+     width: 100%;
+     padding: 12px;
+    border: none;
+    background-color: var(--cor3);
+    font-family: var(--font3);
+    font-weight: bold;
+    border-radius: 10px;
+   
+}
+#mostrar-todos:hover{
+    background-color: var(--cor5);
+}

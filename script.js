@@ -69,3 +69,31 @@ Botoescategorias.forEach(function(botao){
         
     });
 });
+
+// 3 mostrar todos
+const mostrar = document.getElementById('mostrar-todos')
+
+btnmostrar.addEventListener('click', function(){
+    produtos.forEach(function(produto){
+        produto.classList.remove("oculto");
+    
+});
+})
+
+// 4 pesquisar produtos
+const campobusca = window.document.getElementById("campo-busca")
+const btnbuscar = document.getElementById("btn-buscar")
+
+function pesquisarprodutos(){
+    const textodigitado = campobusca.value.toLocaleLowerCase().trim();
+
+    produtos.forEach(function(produto){
+        const nomeproduto = produto.innerHTML.toLocaleLowerCase();
+
+        if(nomeproduto.includes(textodigitado)){
+            produto.classList.remove("oculto");
+        }else{
+            produto.classList.add("oculto")
+        }
+    });
+}
